@@ -1,10 +1,12 @@
 # Day 1: Linux, users and permissions
 
-What I built: ...
+What I built: A Bash script (day-01/permissions.sh) that creates a lab folder with two files (secret.txt and shared.txt), sets restricted permissions on them using chmod (600 and 644), and prints their symbolic and numeric permissions along with a login message.
 
-What it printed: ...
 
-What I learned: ...
+What it printed: -rw------- secret.txt | -rw-r--r-- shared.txt | secret.txt as a number: 600 | shared.txt as a number: 644 | You are logged in as: (your user name)
+
+What I learned: How to check Linux file permissions using ls -l (read r, write w, execute x) and change them with chmod. I also learned the difference between numeric permission codes: 600 gives only the owner read/write access, 644 gives the owner read/write access while letting everyone else read, and 777 gives everyone full access (which is dangerous).
+```[cite: 1, 2, 3]
 
 ![output](output_day1.png)
 
